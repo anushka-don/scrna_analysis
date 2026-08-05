@@ -1,0 +1,33 @@
+name: pseudotime_env
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  # Stable Apple Silicon-compatible base
+  - python=3.11
+  - numpy=1.26
+  - pandas=2.2
+  - scipy=1.13
+
+  # Single-cell and trajectory analysis
+  - scanpy=1.11.5
+  - anndata=0.11.4
+  - python-igraph
+  - leidenalg
+  - scikit-misc
+
+  # Plotting and data handling used by the notebook
+  - matplotlib
+  - seaborn
+  - h5py
+  - scikit-learn
+
+  # Jupyter
+  - ipykernel
+  - jupyterlab
+  - notebook
+
+  - pip
+  

@@ -1,0 +1,26 @@
+name: cpdb_env
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  # Stable choice for CellPhoneDB v5 and Apple Silicon
+  - python=3.10
+  - pip
+  - ipykernel
+  - jupyterlab
+
+  # Install CellPhoneDB and its Python stack through pip.
+  # CellPhoneDB pulls its required dependencies, including:
+  # scanpy, anndata, pandas, numpy, scikit-learn,
+  # geosketch, numpy-groupies, requests, ktplotspy, and tqdm.
+  - pip:
+      - cellphonedb==5.0.1
+      - "numpy>=1.24,<2"
+      - "pandas>=1.5,<2.3"
+      - "scipy>=1.10,<1.14"
+      - "scanpy>=1.10,<1.11"
+      - "anndata>=0.10,<0.11"
+      - "matplotlib>=3.7,<3.9"
+      - "seaborn>=0.13,<0.14"
